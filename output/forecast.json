@@ -1,6 +1,135 @@
 {
-  "status": "stale",
-  "generated_at": "2026-12-24 18:47 UTC",
-  "as_of": "2026-12-23 16:00:00",
-  "message": "Latest usable reading is 32 hours old, too old for a reliable forecast."
+  "status": "ok",
+  "generated_at": "2026-12-24 23:29 UTC",
+  "location": "Delhi (Chandni Chowk)",
+  "as_of": "2026-12-25 02:00:00",
+  "current": {
+    "pm25": 192.0,
+    "category": "Very Poor"
+  },
+  "forecasts": [
+    {
+      "horizon_h": 1,
+      "time": "2026-12-25 03:00:00",
+      "pm25": 192.0,
+      "category": "Very Poor",
+      "method": "persistence"
+    },
+    {
+      "horizon_h": 6,
+      "time": "2026-12-25 08:00:00",
+      "pm25": 182.3,
+      "category": "Very Poor",
+      "method": "model"
+    },
+    {
+      "horizon_h": 24,
+      "time": "2026-12-26 02:00:00",
+      "pm25": 193.0,
+      "category": "Very Poor",
+      "method": "model"
+    }
+  ],
+  "history_24h": [
+    {
+      "time": "2026-12-24 03:00:00",
+      "pm25": null
+    },
+    {
+      "time": "2026-12-24 04:00:00",
+      "pm25": null
+    },
+    {
+      "time": "2026-12-24 05:00:00",
+      "pm25": null
+    },
+    {
+      "time": "2026-12-24 06:00:00",
+      "pm25": null
+    },
+    {
+      "time": "2026-12-24 07:00:00",
+      "pm25": null
+    },
+    {
+      "time": "2026-12-24 08:00:00",
+      "pm25": null
+    },
+    {
+      "time": "2026-12-24 09:00:00",
+      "pm25": null
+    },
+    {
+      "time": "2026-12-24 10:00:00",
+      "pm25": null
+    },
+    {
+      "time": "2026-12-24 11:00:00",
+      "pm25": null
+    },
+    {
+      "time": "2026-12-24 12:00:00",
+      "pm25": null
+    },
+    {
+      "time": "2026-12-24 13:00:00",
+      "pm25": null
+    },
+    {
+      "time": "2026-12-24 14:00:00",
+      "pm25": null
+    },
+    {
+      "time": "2026-12-24 15:00:00",
+      "pm25": null
+    },
+    {
+      "time": "2026-12-24 16:00:00",
+      "pm25": null
+    },
+    {
+      "time": "2026-12-24 17:00:00",
+      "pm25": null
+    },
+    {
+      "time": "2026-12-24 18:00:00",
+      "pm25": null
+    },
+    {
+      "time": "2026-12-24 19:00:00",
+      "pm25": null
+    },
+    {
+      "time": "2026-12-24 20:00:00",
+      "pm25": null
+    },
+    {
+      "time": "2026-12-24 21:00:00",
+      "pm25": 179.0
+    },
+    {
+      "time": "2026-12-24 22:00:00",
+      "pm25": 184.0
+    },
+    {
+      "time": "2026-12-24 23:00:00",
+      "pm25": 193.0
+    },
+    {
+      "time": "2026-12-25 00:00:00",
+      "pm25": 195.0
+    },
+    {
+      "time": "2026-12-25 01:00:00",
+      "pm25": 195.0
+    },
+    {
+      "time": "2026-12-25 02:00:00",
+      "pm25": 192.0
+    }
+  ],
+  "model": {
+    "trained_through": "2026-10-07 19:00:00",
+    "known_weakness": "Under-predicts in winters more severe than any seen in training (e.g. 2025-26 when held out). Gains are smaller and less reliable at 12h and 24h than at 6h."
+  }
 }
